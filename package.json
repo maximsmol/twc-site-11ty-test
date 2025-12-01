@@ -1,0 +1,14 @@
+{
+	"type": "module",
+	"devDependencies": {
+		"@11ty/eleventy": "^3.1.2",
+		"luxon": "^3.7.2",
+		"memoize": "^10.2.0",
+		"sass": "^1.94.2",
+		"yaml": "^2.8.2"
+	},
+	"scripts": {
+		"build": "pnpx @11ty/eleventy",
+		"serve": "pnpx @11ty/eleventy --serve"
+	}
+}
