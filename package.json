@@ -8,7 +8,7 @@
 		"yaml": "^2.8.2"
 	},
 	"scripts": {
-		"build": "pnpx @11ty/eleventy",
-		"serve": "pnpx @11ty/eleventy --serve"
+		"build": "pnpm exec eleventy",
+		"serve": "pnpm exec eleventy --serve"
 	}
 }
